@@ -83,8 +83,8 @@ select,input,button{font-size:16px;padding:8px;margin:4px 0;width:100%;box-sizin
 <p>Phone charging points in Gaza. Search by area:</p>
 <select id="area" onchange="load()">
 <option value="">All areas</option>
-<option>Gaza City</option><option>North Gaza</option>
-<option>Deir al-Balah</option><option>Khan Younis</option><option>Rafah</option>
+<option value="Gaza City">Gaza City</option><option value="North Gaza">North Gaza</option>
+<option value="Deir al-Balah">Deir al-Balah</option><option value="Khan Younis">Khan Younis</option><option value="Rafah">Rafah</option>
 </select>
 <div id="list">Loading...</div>
 <script>
